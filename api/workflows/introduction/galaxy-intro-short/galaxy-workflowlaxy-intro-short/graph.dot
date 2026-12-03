@@ -1,0 +1,15 @@
+digraph main {
+  node [fontname="Atkinson Hyperlegible", shape=box, color=white,style=filled,color=peachpuff,margin="0.2,0.2"];
+  edge [fontname="Atkinson Hyperlegible"];
+  0[color=lightblue,label="ℹ️ Input Dataset\nmutant_R1"]
+  1[label="FastQC"]
+  0 -> 1 [label="output"]
+  2[label="Filter by quality"]
+  0 -> 2 [label="output"]
+  k2fd0ad1d163d45558defe9fe6cc9c19f[color=lightseagreen,label="Output\nfilter1"]
+  2 -> k2fd0ad1d163d45558defe9fe6cc9c19f
+  3[label="Filter by quality"]
+  0 -> 3 [label="output"]
+  k802fbfdda63d47a8a5502aada48279e6[color=lightseagreen,label="Output\nfilter2"]
+  3 -> k802fbfdda63d47a8a5502aada48279e6
+}

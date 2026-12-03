@@ -1,0 +1,24 @@
+digraph main {
+  node [fontname="Atkinson Hyperlegible", shape=box, color=white,style=filled,color=peachpuff,margin="0.2,0.2"];
+  edge [fontname="Atkinson Hyperlegible"];
+  0[color=lightblue,label="ℹ️ Input Dataset\nInput dataset"]
+  1[color=lightblue,label="ℹ️ Input Dataset\nInput dataset"]
+  2[color=lightblue,label="ℹ️ Input Dataset\nInput dataset"]
+  3[color=lightblue,label="ℹ️ Input Dataset\nInput dataset"]
+  4[color=lightblue,label="ℹ️ Input Dataset\nInput dataset"]
+  5[label="snippy"]
+  0 -> 5 [label="output"]
+  1 -> 5 [label="output"]
+  3 -> 5 [label="output"]
+  k7655863719174fb5a435126fda47de33[color=lightseagreen,label="Output\nsnippy_fasta"]
+  5 -> k7655863719174fb5a435126fda47de33
+  k5cb49d0de52e4f1595526d116cbcaedd[color=lightseagreen,label="Output\nsnippy_tabular"]
+  5 -> k5cb49d0de52e4f1595526d116cbcaedd
+  6[label="JBrowse"]
+  5 -> 6 [label="snpgff"]
+  4 -> 6 [label="output"]
+  5 -> 6 [label="snpsbam"]
+  2 -> 6 [label="output"]
+  k4f2621142eef45f0a82c43f76af133ab[color=lightseagreen,label="Output\njbrowse_html"]
+  6 -> k4f2621142eef45f0a82c43f76af133ab
+}
